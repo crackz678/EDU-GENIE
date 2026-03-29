@@ -1,6 +1,6 @@
 // ======= OPENROUTER AI CONFIG =======
-const OPENROUTER_API_KEY = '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'; // <--- Paste your key here!
-const OPENROUTER_MODEL = 'stepfun/step-3.5-flash:free';
+const OPENROUTER_API_KEY = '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'; // <--- Paste your key here!
+const OPENROUTER_MODEL = 'nvidia/nemotron-3-super-120b-a12b:free';;
 
 // ======= STATE =======
 const appState = {
